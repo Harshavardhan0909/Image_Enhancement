@@ -42,4 +42,4 @@ Input → Preprocessing → CLAHE → CNN → Post-processing → Enhanced Outpu
 - Add result comparison graphs
 
 ## 📌 Author
-Your Name
+Korlepara Harshavardhan
