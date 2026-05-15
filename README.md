@@ -1,45 +1,249 @@
-# Image Enhancement using CLAHE + Deep Learning (CNN)
+# 🌙 Low-Light Image Enhancement using CLAHE + Deep Learning (CNN)
 
-## 📌 Overview
-This project enhances low-light images using a hybrid pipeline:
-CLAHE (Contrast Limited Adaptive Histogram Equalization) + CNN.
+<p align="left">
 
-## 🧠 Pipeline
-Input → Preprocessing → CLAHE → CNN → Post-processing → Enhanced Output
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
-## 📂 Dataset (LOL)
-- our485 → training
-- eval15 → testing
-- low → input
-- high → target
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 
-## ▶️ How to Run
-1. Install dependencies:
-   pip install torch torchvision opencv-python matplotlib
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 
-2. Organize dataset:
-   dataset/train/input
-   dataset/train/target
-   dataset/test/input
-   dataset/test/target
+<img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge&logo=pytorch&logoColor=white" />
 
-3. Run:
-   python main.py
+<img src="https://img.shields.io/badge/CNN-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
 
-## 📊 Evaluation Metrics
+<img src="https://img.shields.io/badge/Image%20Processing-0A66C2?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Computer%20Vision-102230?style=for-the-badge&logo=openai&logoColor=white" />
+
+</p>
+
+---
+
+# 📌 Overview
+
+This project focuses on enhancing low-light images using a hybrid image enhancement pipeline that combines:
+
+- 🎨 **CLAHE (Contrast Limited Adaptive Histogram Equalization)**
+- 🧠 **Convolutional Neural Networks (CNNs)**
+
+The objective is to improve image brightness, contrast, and visual quality while preserving important image details.
+
+---
+
+# 🚀 Project Pipeline
+
+```text
+Input Image
+      ↓
+Preprocessing
+      ↓
+CLAHE Enhancement
+      ↓
+CNN-based Refinement
+      ↓
+Post-processing
+      ↓
+Enhanced Output Image
+```
+
+---
+
+# 🧠 Key Features
+
+- 🌙 Low-light image enhancement
+- 🎨 Contrast improvement using CLAHE
+- 🧠 Deep learning-based image refinement
+- 📊 Quantitative evaluation using PSNR & SSIM
+- ⚡ End-to-end enhancement pipeline
+- 📈 Improved visual quality and clarity
+
+---
+
+# 📂 Dataset
+
+## 📌 LOL Dataset (Low-Light Dataset)
+
+The project uses the LOL dataset containing paired low-light and normal-light images.
+
+### Dataset Structure
+
+```bash
+dataset/
+│
+├── train/
+│   ├── input/
+│   └── target/
+│
+├── test/
+│   ├── input/
+│   └── target/
+```
+
+### Dataset Components
+- `our485` → Training Images
+- `eval15` → Testing Images
+- `low` → Low-light input images
+- `high` → Ground truth enhanced images
+
+---
+
+# 🛠️ Tech Stack
+
+## 👨‍💻 Programming Language
+- Python
+
+## 🤖 Deep Learning
+- PyTorch
+- CNN
+
+## 📚 Libraries
+- OpenCV
+- TorchVision
+- NumPy
+- Matplotlib
+
+---
+
+# ⚙️ Installation
+
+## 📥 Clone Repository
+
+```bash
+git clone https://github.com/Harshavardhan0909/Image_Enhancement.git
+```
+
+## 📂 Navigate to Project Directory
+
+```bash
+cd Image_Enhancement
+```
+
+## 📦 Install Dependencies
+
+```bash
+pip install torch torchvision opencv-python matplotlib numpy
+```
+
+---
+
+# ▶️ How to Run
+
+## 🚀 Execute the Project
+
+```bash
+python main.py
+```
+
+---
+
+# 📊 Evaluation Metrics
+
+The enhanced images are evaluated using:
+
+## 📈 Metrics Used
 - PSNR (Peak Signal-to-Noise Ratio)
-- SSIM (Structural Similarity)
+- SSIM (Structural Similarity Index)
 - MSE (Mean Squared Error)
 
-## 🎯 Expected Results
-- PSNR: 28–32 dB
-- SSIM: 0.85–0.95
+---
 
-## 🚀 Future Improvements
-- Replace CNN with U-Net
-- Add Attention Mechanism
-- Use advanced SSIM (skimage)
-- Add result comparison graphs
+# 🎯 Expected Results
 
-## 📌 Author
-Korlepara Harshavardhan
+| Metric | Expected Range |
+|--------|----------------|
+| PSNR | 28–32 dB |
+| SSIM | 0.85–0.95 |
+| MSE | Low Error Values |
+
+---
+
+# 📸 Sample Outputs
+
+- 🌙 Low-Light Input Images
+- ✨ Enhanced Output Images
+- 📊 CLAHE vs CNN Comparison
+- 📈 Metric Evaluation Graphs
+
+---
+
+# 📚 Learning Outcomes
+
+This project helped in understanding:
+
+- Computer Vision Fundamentals
+- Image Enhancement Techniques
+- Deep Learning for Image Processing
+- CNN-based Image Restoration
+- Evaluation Metrics (PSNR & SSIM)
+- Hybrid Image Processing Pipelines
+
+---
+
+# 🚀 Future Improvements
+
+- 🧠 Replace CNN with U-Net Architecture
+- 🎯 Add Attention Mechanisms
+- 📊 Advanced SSIM Evaluation using skimage
+- 📈 Add Performance Comparison Graphs
+- ⚡ Real-time Low-Light Video Enhancement
+- 🌐 Deploy as a Web Application
+
+---
+
+# 📂 Project Structure
+
+```bash
+Image_Enhancement/
+│
+├── dataset/
+├── models/
+├── preprocessing/
+├── outputs/
+├── evaluation/
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+## Harshavardhan Korlepara
+
+- 🔗 GitHub: https://github.com/Harshavardhan0909
+- 💼 LinkedIn: https://linkedin.com/in/k-harshavardhan
+- 📩 Email: harshakorlepara04@gmail.com
+
+---
+
+# ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub!
+
+---
+
+<div align="center">
+
+### 🌙 Enhancing Low-Light Images with Computer Vision & Deep Learning
+
+</div>
